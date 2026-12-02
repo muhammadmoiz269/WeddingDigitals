@@ -103,6 +103,7 @@ async function fetchCategoryCards(
       meta_title: doc.meta_title,
       meta_description: doc.meta_description,
       image_alt_text: doc.image_alt_text,
+      card_code: doc.card_code,
     })) as CardProduct[];
 
     return { cards, total };
