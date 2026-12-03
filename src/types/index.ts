@@ -51,6 +51,7 @@ export interface CardProduct {
   id: string;
   slug: string;
   name: string;
+  card_code?: string;
   base_price: number;
   original_price?: number;
   /** Per-card price for small inner cards added for extra ceremonies (e.g. Valima, Nikkah) */

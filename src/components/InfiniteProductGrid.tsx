@@ -544,9 +544,16 @@ function CardGridItem({
 
           {/* Content */}
           <div className="p-5 flex flex-col flex-1">
-            <span className="text-[10px] font-semibold uppercase tracking-[0.15em] text-champagne">
-              {card.category}
-            </span>
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-[10px] font-semibold uppercase tracking-[0.15em] text-champagne">
+                {card.category}
+              </span>
+              {card.card_code && (
+                <span className="text-[10px] font-semibold uppercase tracking-[0.15em] text-charcoal/40">
+                  {card.card_code}
+                </span>
+              )}
+            </div>
             <h3 className="font-heading text-lg font-semibold text-charcoal-dark mt-1 mb-2 leading-snug line-clamp-2 group-hover:text-champagne-dark transition-colors duration-300">
               {card.name}
             </h3>
